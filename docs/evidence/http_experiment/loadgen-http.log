@@ -1,0 +1,3 @@
+2026-12-24T12:02:02Z level=INFO event=loadgen_start mode=http url="http://cloud-app:8000/api/slow?ms=50" concurrency=8 duration_s=90
+2026-12-24T12:03:32Z level=INFO event=loadgen_finish mode=http total=12147 throughput_rps=134.73
+SUMMARY {"mode": "http", "url": "http://cloud-app:8000/api/slow?ms=50", "concurrency": 8, "duration_s": 90.16, "total_requests": 12147, "success_requests": 12147, "error_requests": 0, "throughput_rps": 134.73, "avg_ms": 59.35, "p50_ms": 57.23, "p95_ms": 67.41, "p99_ms": 85.46, "status_counts": {"200": 12147}}

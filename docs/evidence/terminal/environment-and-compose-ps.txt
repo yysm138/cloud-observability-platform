@@ -1,0 +1,38 @@
+=== date ===
+2026-12-24T12:04:22Z
+=== uname ===
+Linux boot2docker 4.19.130-boot2docker #1 SMP Mon Jun 29 23:52:55 UTC 2020 x86_64 GNU/Linux
+=== os ===
+NAME=Boot2Docker
+VERSION=19.03.12
+ID=boot2docker
+=== docker ===
+Docker version 19.03.12, build 48a66213fe
+=== compose ===
+Docker Compose version v2.24.6
+=== memory ===
+              total        used        free      shared  buff/cache   available
+Mem:           3944         476        1857         275        1610        3162
+Swap:          1906           0        1906
+=== cpus ===
+4
+=== compose ps ===
+NAME            IMAGE                                         COMMAND                  SERVICE         CREATED          STATUS                    PORTS
+alertmanager    prom/alertmanager:v0.26.0                     "/bin/alertmanager -…"   alertmanager    12 minutes ago   Up 12 minutes (healthy)   0.0.0.0:9093->9093/tcp
+cadvisor        gcr.m.daocloud.io/cadvisor/cadvisor:v0.47.2   "/usr/bin/cadvisor -…"   cadvisor        12 minutes ago   Up 12 minutes (healthy)   0.0.0.0:8080->8080/tcp
+cloud-app       cloud-observability/cloud-app:1.0.0           "python -u app.py"       cloud-app       9 minutes ago    Up 9 minutes (healthy)    0.0.0.0:8000->8000/tcp
+grafana         grafana/grafana:10.2.2                        "/run.sh"                grafana         12 minutes ago   Up 2 minutes (healthy)    0.0.0.0:3000->3000/tcp
+loki            grafana/loki:2.9.4                            "/usr/bin/loki -conf…"   loki            12 minutes ago   Up 12 minutes             0.0.0.0:3100->3100/tcp
+node-exporter   prom/node-exporter:v1.7.0                     "/bin/node_exporter …"   node-exporter   12 minutes ago   Up 12 minutes             0.0.0.0:9100->9100/tcp
+prometheus      prom/prometheus:v2.47.0                       "/bin/prometheus --c…"   prometheus      12 minutes ago   Up 12 minutes (healthy)   0.0.0.0:9090->9090/tcp
+promtail        grafana/promtail:2.9.4                        "/usr/bin/promtail -…"   promtail        12 minutes ago   Up 12 minutes             
+=== docker stats ===
+NAME                CPU %               MEM USAGE / LIMIT
+cloud-app           0.04%               14.75MiB / 3.852GiB
+grafana             0.03%               89.6MiB / 3.852GiB
+promtail            0.75%               34.01MiB / 3.852GiB
+prometheus          0.05%               87.01MiB / 3.852GiB
+node-exporter       0.00%               9.043MiB / 3.852GiB
+alertmanager        0.00%               15.07MiB / 3.852GiB
+cadvisor            2.35%               35.21MiB / 3.852GiB
+loki                0.49%               47.36MiB / 3.852GiB

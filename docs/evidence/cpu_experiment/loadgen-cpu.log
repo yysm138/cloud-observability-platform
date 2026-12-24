@@ -1,0 +1,3 @@
+2026-12-24T11:56:21Z level=INFO event=loadgen_start mode=cpu workers=4 duration_s=150 host=3702ee191ae4
+2026-12-24T11:58:51Z level=INFO event=loadgen_finish mode=cpu workers=4 duration_s=150.22 status=completed
+SUMMARY {"mode": "cpu", "workers": 4, "duration_s": 150.22, "status": "completed"}

@@ -1,0 +1,35 @@
+groups:
+  - name: cloud-observability-alerts
+    rules:
+      # 核心告警：宿主机 CPU 使用率超过 60% 且持续 30 秒
+      - alert: HighCPUUsage
+        expr: 100 - (avg(rate(node_cpu_seconds_total{mode="idle"}[1m])) * 100) > 60
+        for: 30s
+        labels:
+          severity: warning
+          component: host
+        annotations:
+          summary: "宿主机 CPU 使用率超过阈值"
+          description: "节点 {{ $labels.instance }} 的 CPU 使用率持续 30 秒高于 60%，当前值为 {{ printf \"%.2f\" $value }}%。请检查是否有异常进程。"
+
+      # 辅助告警：宿主机内存使用率超过 85% 且持续 1 分钟
+      - alert: HighMemoryUsage
+        expr: (1 - node_memory_MemAvailable_bytes / node_memory_MemTotal_bytes) * 100 > 85
+        for: 1m
+        labels:
+          severity: warning
+          component: host
+        annotations:
+          summary: "宿主机内存使用率超过阈值"
+          description: "节点 {{ $labels.instance }} 的内存使用率持续 1 分钟高于 85%，当前值为 {{ printf \"%.2f\" $value }}%。"
+
+      # 辅助告警：任一抓取目标不可达（up == 0）持续 30 秒
+      - alert: InstanceDown
+        expr: up == 0
+        for: 30s
+        labels:
+          severity: critical
+          component: exporter
+        annotations:
+          summary: "监控目标 {{ $labels.job }} 不可用"
+          description: "目标 {{ $labels.instance }} 已持续 30 秒无法被抓取（up == 0），请检查容器或 exporter 是否异常。"

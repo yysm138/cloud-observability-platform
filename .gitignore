@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+*.tmp
+*.log
+runtime/
+# 压测过程中生成的临时文件（正式证据另存于 docs/evidence）
+docs/evidence/tmp/

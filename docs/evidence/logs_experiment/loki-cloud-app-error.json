@@ -1,0 +1,134 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "streams",
+    "result": [
+      {
+        "stream": {
+          "container": "cloud-app",
+          "job": "docker"
+        },
+        "values": [
+          [
+            "1798113324160239626",
+            "2026-12-24T11:55:24Z level=ERROR event=invalid_slow_param value=abc"
+          ],
+          [
+            "1798113324147061112",
+            "2026-12-24T11:55:24Z level=ERROR event=invalid_order_payload reason=invalid_quantity quantity=0"
+          ],
+          [
+            "1798113324134524976",
+            "2026-12-24T11:55:24Z level=ERROR event=order_not_found order_id=999999"
+          ],
+          [
+            "1798113259387287247",
+            "2026-12-24T11:54:19Z level=ERROR event=invalid_slow_param value=abc"
+          ],
+          [
+            "1798113259384913021",
+            "2026-12-24T11:54:19Z level=ERROR event=invalid_order_payload reason=invalid_quantity quantity=0"
+          ],
+          [
+            "1798113259381786404",
+            "2026-12-24T11:54:19Z level=ERROR event=order_not_found order_id=999999"
+          ]
+        ]
+      }
+    ],
+    "stats": {
+      "summary": {
+        "bytesProcessedPerSecond": 134180,
+        "linesProcessedPerSecond": 1415,
+        "totalBytesProcessed": 1896,
+        "totalLinesProcessed": 20,
+        "execTime": 0.01413,
+        "queueTime": 0.000228,
+        "subqueries": 0,
+        "totalEntriesReturned": 6,
+        "splits": 7,
+        "shards": 7,
+        "totalPostFilterLines": 6,
+        "totalStructuredMetadataBytesProcessed": 0
+      },
+      "querier": {
+        "store": {
+          "totalChunksRef": 0,
+          "totalChunksDownloaded": 0,
+          "chunksDownloadTime": 0,
+          "chunk": {
+            "headChunkBytes": 0,
+            "headChunkLines": 0,
+            "decompressedBytes": 0,
+            "decompressedLines": 0,
+            "compressedBytes": 0,
+            "totalDuplicates": 0,
+            "postFilterLines": 0,
+            "headChunkStructuredMetadataBytes": 0,
+            "decompressedStructuredMetadataBytes": 0
+          }
+        }
+      },
+      "ingester": {
+        "totalReached": 6,
+        "totalChunksMatched": 1,
+        "totalBatches": 7,
+        "totalLinesSent": 6,
+        "store": {
+          "totalChunksRef": 0,
+          "totalChunksDownloaded": 0,
+          "chunksDownloadTime": 0,
+          "chunk": {
+            "headChunkBytes": 1896,
+            "headChunkLines": 20,
+            "decompressedBytes": 0,
+            "decompressedLines": 0,
+            "compressedBytes": 0,
+            "totalDuplicates": 0,
+            "postFilterLines": 6,
+            "headChunkStructuredMetadataBytes": 0,
+            "decompressedStructuredMetadataBytes": 0
+          }
+        }
+      },
+      "cache": {
+        "chunk": {
+          "entriesFound": 0,
+          "entriesRequested": 0,
+          "entriesStored": 0,
+          "bytesReceived": 0,
+          "bytesSent": 0,
+          "requests": 0,
+          "downloadTime": 0
+        },
+        "index": {
+          "entriesFound": 0,
+          "entriesRequested": 0,
+          "entriesStored": 0,
+          "bytesReceived": 0,
+          "bytesSent": 0,
+          "requests": 0,
+          "downloadTime": 0
+        },
+        "result": {
+          "entriesFound": 0,
+          "entriesRequested": 0,
+          "entriesStored": 0,
+          "bytesReceived": 0,
+          "bytesSent": 0,
+          "requests": 0,
+          "downloadTime": 0
+        },
+        "statsResult": {
+          "entriesFound": 0,
+          "entriesRequested": 0,
+          "entriesStored": 0,
+          "bytesReceived": 0,
+          "bytesSent": 0,
+          "requests": 0,
+          "downloadTime": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "streams",
+    "result": [
+      {
+        "stream": {
+          "container": "cloud-app",
+          "job": "docker"
+        },
+        "values": [
+          [
+            "1798113564262954870",
+            "2026-12-24T11:59:24Z level=INFO event=alert_webhook_received alertname=HighCPUUsage status=resolved severity=warning summary=\"宿主机 CPU 使用率超过阈值\""
+          ],
+          [
+            "1798113459238773289",
+            "2026-12-24T11:57:39Z level=WARNING event=alert_webhook_received alertname=HighCPUUsage status=firing severity=warning summary=\"宿主机 CPU 使用率超过阈值\""
+          ],
+          [
+            "1798113324160239626",
+            "2026-12-24T11:55:24Z level=ERROR event=invalid_slow_param value=abc"
+          ],
+          [
+            "1798113324147061112",
+            "2026-12-24T11:55:24Z level=ERROR event=invalid_order_payload reason=invalid_quantity quantity=0"
+          ],
+          [
+            "1798113324134524976",
+            "2026-12-24T11:55:24Z level=ERROR event=order_not_found order_id=999999"
+          ],
+          [
+            "1798113323990459560",
+            "2026-12-24T11:55:23Z level=INFO event=order_created order_id=10 item=monitor quantity=2"
+          ],
+          [
+            "1798113323970205630",
+            "2026-12-24T11:55:23Z level=INFO event=order_created order_id=9 item=headset quantity=1"
+          ],
+          [
+            "1798113323947404969",
+            "2026-12-24T11:55:23Z level=INFO event=order_created order_id=8 item=keyboard quantity=3"
+          ],
+          [
+            "1798113323928238813",
+            "2026-12-24T11:55:23Z level=INFO event=order_created order_id=7 item=mouse quantity=1"
+          ],
+          [
+            "1798113323904972172",
+            "2026-12-24T11:55:23Z level=INFO event=order_created order_id=6 item=notebook quantity=2"
+          ],
+          [
+            "1798113298431172207",
+            "2026-12-24T11:54:58Z level=INFO event=service_start service=cloud-order-demo version=1.0.0 port=8000 db=/app/data/orders.db"
+          ],
+          [
+            "1798113259387287247",
+            "2026-12-24T11:54:19Z level=ERROR event=invalid_slow_param value=abc"
+          ],
+          [
+            "1798113259384913021",
+            "2026-12-24T11:54:19Z level=ERROR event=invalid_order_payload reason=invalid_quantity quantity=0"
+          ],
+          [
+            "1798113259381786404",
+            "2026-12-24T11:54:19Z level=ERROR event=order_not_found order_id=999999"
+          ],
+          [
+            "1798113259220491469",
+            "2026-12-24T11:54:19Z level=INFO event=order_created order_id=5 item=monitor quantity=2"
+          ],
+          [
+            "1798113259209623654",
+            "2026-12-24T11:54:19Z level=INFO event=order_created order_id=4 item=headset quantity=1"
+          ],
+          [
+            "1798113259187702534",
+            "2026-12-24T11:54:19Z level=INFO event=order_created order_id=3 item=keyboard quantity=3"
+          ],
+          [
+            "1798113259178057139",
+            "2026-12-24T11:54:19Z level=INFO event=order_created order_id=2 item=mouse quantity=1"
+          ],
+          [
+            "1798113259165665882",
+            "2026-12-24T11:54:19Z level=INFO event=order_created order_id=1 item=notebook quantity=2"
+          ],
+          [
+            "1798113139918341117",
+            "2026-12-24T11:52:19Z level=INFO event=service_start service=cloud-order-demo version=1.0.0 port=8000 db=/app/data/orders.db"
+          ]
+        ]
+      }
+    ],
+    "stats": {
+      "summary": {
+        "bytesProcessedPerSecond": 105820,
+        "linesProcessedPerSecond": 1116,
+        "totalBytesProcessed": 1896,
+        "totalLinesProcessed": 20,
+        "execTime": 0.017917,
+        "queueTime": 0.000232,
+        "subqueries": 0,
+        "totalEntriesReturned": 20,
+        "splits": 7,
+        "shards": 0,
+        "totalPostFilterLines": 20,
+        "totalStructuredMetadataBytesProcessed": 0
+      },
+      "querier": {
+        "store": {
+          "totalChunksRef": 0,
+          "totalChunksDownloaded": 0,
+          "chunksDownloadTime": 0,
+          "chunk": {
+            "headChunkBytes": 0,
+            "headChunkLines": 0,
+            "decompressedBytes": 0,
+            "decompressedLines": 0,
+            "compressedBytes": 0,
+            "totalDuplicates": 0,
+            "postFilterLines": 0,
+            "headChunkStructuredMetadataBytes": 0,
+            "decompressedStructuredMetadataBytes": 0
+          }
+        }
+      },
+      "ingester": {
+        "totalReached": 6,
+        "totalChunksMatched": 1,
+        "totalBatches": 7,
+        "totalLinesSent": 20,
+        "store": {
+          "totalChunksRef": 0,
+          "totalChunksDownloaded": 0,
+          "chunksDownloadTime": 0,
+          "chunk": {
+            "headChunkBytes": 1896,
+            "headChunkLines": 20,
+            "decompressedBytes": 0,
+            "decompressedLines": 0,
+            "compressedBytes": 0,
+            "totalDuplicates": 0,
+            "postFilterLines": 20,
+            "headChunkStructuredMetadataBytes": 0,
+            "decompressedStructuredMetadataBytes": 0
+          }
+        }
+      },
+      "cache": {
+        "chunk": {
+          "entriesFound": 0,
+          "entriesRequested": 0,
+          "entriesStored": 0,
+          "bytesReceived": 0,
+          "bytesSent": 0,
+          "requests": 0,
+          "downloadTime": 0
+        },
+        "index": {
+          "entriesFound": 0,
+          "entriesRequested": 0,
+          "entriesStored": 0,
+          "bytesReceived": 0,
+          "bytesSent": 0,
+          "requests": 0,
+          "downloadTime": 0
+        },
+        "result": {
+          "entriesFound": 0,
+          "entriesRequested": 0,
+          "entriesStored": 0,
+          "bytesReceived": 0,
+          "bytesSent": 0,
+          "requests": 0,
+          "downloadTime": 0
+        },
+        "statsResult": {
+          "entriesFound": 0,
+          "entriesRequested": 0,
+          "entriesStored": 0,
+          "bytesReceived": 0,
+          "bytesSent": 0,
+          "requests": 0,
+          "downloadTime": 0
+        }
+      }
+    }
+  }
+}

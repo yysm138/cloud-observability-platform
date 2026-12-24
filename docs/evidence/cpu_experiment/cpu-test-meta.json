@@ -1,0 +1,20 @@
+{
+  "t_launch_epoch": 1798113379.917,
+  "t_launch_utc": "2026-12-24T11:56:19Z",
+  "started_at_container": "2026-12-24T11:56:20.842750717Z",
+  "firing_epoch": 1798113457.3700206,
+  "firing_utc": "2026-12-24T11:57:37Z",
+  "resolved_epoch": 1798113564.2303815,
+  "resolved_utc": "2026-12-24T11:59:24Z",
+  "baseline_firing_notifications": 0,
+  "baseline_resolved_notifications": 0,
+  "final_firing_notifications": 1,
+  "final_resolved_notifications": 1,
+  "cpu_query": "100 - (avg(rate(node_cpu_seconds_total{mode=\"idle\"}[1m])) * 100)",
+  "loadgen": {
+    "workers": 4,
+    "duration_s": 150,
+    "container": "loadgen-cpu",
+    "image": "cloud-observability/loadgen:1.0.0"
+  }
+}

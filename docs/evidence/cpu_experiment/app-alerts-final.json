@@ -1,0 +1,18 @@
+[
+  {
+    "id": 2,
+    "received_at": "2026-12-24T11:59:24Z",
+    "alertname": "HighCPUUsage",
+    "status": "resolved",
+    "severity": "warning",
+    "summary": "宿主机 CPU 使用率超过阈值"
+  },
+  {
+    "id": 1,
+    "received_at": "2026-12-24T11:57:39Z",
+    "alertname": "HighCPUUsage",
+    "status": "firing",
+    "severity": "warning",
+    "summary": "宿主机 CPU 使用率超过阈值"
+  }
+]

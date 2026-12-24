@@ -1,0 +1,50 @@
+{
+  "t_launch_epoch": 1798113720.51,
+  "t_launch_utc": "2026-12-24T12:02:00Z",
+  "t_end_epoch": 1798113814.486,
+  "t_end_utc": "2026-12-24T12:03:34Z",
+  "container_started_at": "2026-12-24T12:02:01.257676179Z",
+  "pre_slow_rps": 0.0,
+  "final_metrics": {
+    "slow_rps": 134.25771615225653,
+    "total_requests": 11353.0,
+    "avg_latency_s": 0.052166539267461114,
+    "p95_latency_s": 0.0975,
+    "loadgen_cpu_cores": 0.19185458911050715,
+    "cloud_app_cpu_cores": 0.2688618502761072,
+    "orders_count": 10.0
+  },
+  "loadgen_summary": {
+    "mode": "http",
+    "url": "http://cloud-app:8000/api/slow?ms=50",
+    "concurrency": 8,
+    "duration_s": 90.16,
+    "total_requests": 12147,
+    "success_requests": 12147,
+    "error_requests": 0,
+    "throughput_rps": 134.73,
+    "avg_ms": 59.35,
+    "p50_ms": 57.23,
+    "p95_ms": 67.41,
+    "p99_ms": 85.46,
+    "status_counts": {
+      "200": 12147
+    }
+  },
+  "loadgen": {
+    "concurrency": 8,
+    "duration_s": 90,
+    "slow_ms": 50,
+    "url": "http://cloud-app:8000/api/slow?ms=50",
+    "container": "loadgen-http"
+  },
+  "expressions": {
+    "slow_rps": "sum(rate(app_requests_total{path=\"/api/slow\",status=\"200\"}[1m]))",
+    "total_requests": "sum(app_requests_total)",
+    "avg_latency_s": "sum(rate(app_request_duration_seconds_sum[1m])) / clamp_min(sum(rate(app_request_duration_seconds_count[1m])), 0.000001)",
+    "p95_latency_s": "histogram_quantile(0.95, sum(rate(app_request_duration_seconds_bucket[1m])) by (le))",
+    "loadgen_cpu_cores": "sum(rate(container_cpu_usage_seconds_total{name=\"loadgen-http\"}[1m]))",
+    "cloud_app_cpu_cores": "sum(rate(container_cpu_usage_seconds_total{name=\"cloud-app\"}[1m]))",
+    "orders_count": "max(app_db_orders_count)"
+  }
+}

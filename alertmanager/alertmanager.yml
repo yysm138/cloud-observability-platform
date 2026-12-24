@@ -1,0 +1,15 @@
+global:
+  resolve_timeout: 1m
+
+route:
+  receiver: 'cloud-app-webhook'
+  group_by: ['alertname']
+  group_wait: 5s
+  group_interval: 15s
+  repeat_interval: 30m
+
+receivers:
+  - name: 'cloud-app-webhook'
+    webhook_configs:
+      - url: 'http://cloud-app:8000/webhook/alertmanager'
+        send_resolved: true

@@ -1,0 +1,16 @@
+test_alertmanager_webhook_firing_and_resolved (test_demo_app.CloudAppTests.test_alertmanager_webhook_firing_and_resolved) ... ok
+test_create_query_and_persist_order (test_demo_app.CloudAppTests.test_create_query_and_persist_order) ... ok
+test_custom_metrics_format (test_demo_app.CloudAppTests.test_custom_metrics_format) ... ok
+test_health_and_home (test_demo_app.CloudAppTests.test_health_and_home) ... ok
+test_invalid_inputs_and_unknown_route (test_demo_app.CloudAppTests.test_invalid_inputs_and_unknown_route) ... ok
+test_invalid_webhook_rejected (test_demo_app.CloudAppTests.test_invalid_webhook_rejected) ... ok
+test_compose_declares_core_services_and_testing_profile (test_helpers.HelperTests.test_compose_declares_core_services_and_testing_profile) ... ok
+test_dashboards_are_valid_json_and_have_thresholds (test_helpers.HelperTests.test_dashboards_are_valid_json_and_have_thresholds) ... ok
+test_loadgen_percentile (test_helpers.HelperTests.test_loadgen_percentile) ... ok
+test_sqlite_schema_has_two_tables (test_helpers.HelperTests.test_sqlite_schema_has_two_tables) ... ok
+test_yaml_text_contains_required_jobs_and_alerts (test_helpers.HelperTests.test_yaml_text_contains_required_jobs_and_alerts) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.175s
+
+OK

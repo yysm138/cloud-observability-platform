@@ -1,0 +1,14 @@
+$ docker --version
+Docker version 19.03.12, build 48a66213fe
+$ docker compose version
+Docker Compose version v2.24.6
+$ docker compose ps --format "table {{.Name}}\t{{.Image}}\t{{.Status}}"
+NAME            IMAGE                                         STATUS
+alertmanager    prom/alertmanager:v0.26.0                     Up 29 minutes (healthy)
+cadvisor        gcr.m.daocloud.io/cadvisor/cadvisor:v0.47.2   Up 29 minutes (healthy)
+cloud-app       cloud-observability/cloud-app:1.0.0           Up 27 minutes (healthy)
+grafana         grafana/grafana:10.2.2                        Up 20 minutes (healthy)
+loki            grafana/loki:2.9.4                            Up 29 minutes
+node-exporter   prom/node-exporter:v1.7.0                     Up 29 minutes
+prometheus      prom/prometheus:v2.47.0                       Up 29 minutes (healthy)
+promtail        grafana/promtail:2.9.4                        Up 29 minutes
